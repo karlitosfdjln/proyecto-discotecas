@@ -24,7 +24,7 @@ section{
 }
 article{
     background-color: rgb(247, 4, 247);
-    display: block;
+    display: grid
     border-image: 10px;
     margin: 5%;
     justify-items:  center;
